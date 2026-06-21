@@ -1,0 +1,298 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ==========================
+   BODY
+========================== */
+
+body{
+    font-family:'Inter', sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #faf7f2,
+        #f6f0e5,
+        #ffffff
+    );
+
+    color:#2d3748;
+    line-height:1.8;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    background:
+    linear-gradient(
+        135deg,
+        #1a2238,
+        #27374d,
+        #526d82
+    );
+
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+    position:relative;
+    overflow:hidden;
+}
+
+header::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:rgba(212,175,55,0.08);
+    top:-120px;
+    left:-120px;
+}
+
+header::after{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    background:rgba(212,175,55,0.05);
+    right:-150px;
+    bottom:-180px;
+}
+
+.hero{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-family:'Poppins', sans-serif;
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#f1f5f9;
+}
+
+.tagline{
+    color:#e7c873;
+    margin-top:15px;
+    font-weight:500;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 25px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+    background:white;
+
+    padding:35px;
+    margin-bottom:30px;
+
+    border-radius:22px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* ==========================
+   HEADING
+========================== */
+
+h2{
+    font-family:'Poppins', sans-serif;
+
+    color:#b8860b;
+
+    margin-bottom:20px;
+
+    border-bottom:3px solid #d4af37;
+
+    padding-bottom:10px;
+}
+
+h3{
+    font-family:'Poppins', sans-serif;
+}
+
+/* ==========================
+   DATA DIRI
+========================== */
+
+ul{
+    padding-left:25px;
+}
+
+ul li{
+    margin-bottom:10px;
+}
+
+/* ==========================
+   SKILLS
+========================== */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skills span{
+
+    background:
+    linear-gradient(
+        135deg,
+        #b8860b,
+        #d4af37
+    );
+
+    color:white;
+
+    padding:12px 18px;
+
+    border-radius:25px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.skills span:hover{
+    transform:scale(1.08);
+
+    box-shadow:
+    0 8px 18px rgba(212,175,55,0.4);
+}
+
+/* ==========================
+   PROJECT CARD
+========================== */
+
+.project-card{
+
+    background:#fffdf8;
+
+    border-left:6px solid #d4af37;
+
+    padding:25px;
+
+    margin-top:15px;
+
+    border-radius:15px;
+
+    transition:0.3s;
+}
+
+.project-card:hover{
+
+    transform:translateX(10px);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.08);
+}
+
+.project-card h3{
+
+    color:#1a2238;
+
+    margin-bottom:10px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:
+    linear-gradient(
+        135deg,
+        #1a2238,
+        #27374d
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+footer p{
+    text-align:center;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f6f0e5;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#b8860b;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#8f6b0f;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .card{
+        padding:25px;
+    }
+
+    .skills{
+        justify-content:center;
+    }
+}
